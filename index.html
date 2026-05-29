@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafío Web: Fibonacci y Primos</title>
+    <link rel="stylesheet" href="styles css\stylesindex.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <h1>Matemáticas que resuelven problemas: Fibonacci y Números Primos en la vida real</h1>
+        <p class="author"><strong>Estudiante:</strong> Benjamin</p>
+    </header>
+
+    <main class="container">
+        <section class="card xml-section">
+            <h2>Contexto del Problema Real</h2>
+            <p>
+                En el ámbito de la seguridad informática y la optimización de redes, la generación de ráfagas de sincronización requiere de patrones que no sean fácilmente predecibles para evitar ataques de denegación de servicio (DoS). Este proyecto simula un sistema de validación de ráfagas donde las etapas de transmisión siguen la <strong>Secuencia de Fibonacci</strong>, pero solo los pulsos que coinciden con <strong>Números Primos</strong> se utilizan como llaves de verificación criptográfica para el acceso seguro.
+            </p>
+        </section>
+
+        <section class="card xml-section">
+            <h2>Explicación del Algoritmo</h2>
+            <p>
+                El sistema solicita una cantidad de términos. Primero, genera la secuencia de Fibonacci sumando los dos valores anteriores de forma sucesiva ($F_n = F_{n-1} + F_{n-2}$). Posteriormente, cada número generado es evaluado por un algoritmo de descarte: se cuenta cuántos divisores exactos posee entre 1 y sí mismo. Si el número tiene exactamente 2 divisores, es clasificado y resaltado como un número primo apto para la seguridad informática.
+            </p>
+        </section>
+
+        <section class="card interaction-section">
+            <h2>Generador y Validador de Seguridad</h2>
+            <form id="cryptoForm" onsubmit="return false;">
+                <div class="form-group">
+                    <label for="terminosInput">Cantidad de términos a generar (1 - 30):</label>
+                    <input type="number" id="terminosInput" min="1" max="30" required placeholder="Ej. 10">
+                </div>
+                <button type="button" id="btnCalcular">Generar y Verificar</button>
+            </form>
+        </section>
+
+        <section class="card result-section">
+            <h2>Resultados del Análisis</h2>
+            <div id="resultadoArea" class="resultado-contenedor">
+                <p class="placeholder-text">Ingrese la cantidad de términos y presione el botón para iniciar el análisis.</p>
+            </div>
+        </section>
+
+        <section class="card xml-section">
+            <h2>Conclusión</h2>
+            <p>
+                La aplicación conjunta de estos dos conceptos demuestra cómo las matemáticas puras ofrecen soluciones prácticas en la ingeniería de sistemas. La predictibilidad controlada de Fibonacci sumada a la naturaleza de los números primos permite estructurar sistemas de filtrado de datos eficientes y lógicos, reduciendo el procesamiento innecesario en la verificación de claves.
+            </p>
+        </section>
+    </main>
+
+    <script src="script js/script.js"></script>
+</body>
+</html>
